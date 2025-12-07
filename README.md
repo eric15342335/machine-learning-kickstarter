@@ -28,8 +28,8 @@ Speed boost (Data Pipeline):
 Text corpus data:
 
 * `nltk`: Text data cleaning (stopword removal, lemmatization, steming, etc).
-        - You could use `spacy` which supposed to be more modern, but it is slower (since you need to load models instead of if-else rules).
-        - I would move on to using pretrained (Modern)-BERT text encoders from huggingface `transformers` if I want greater (not guaranteed, potential) performance.
+  - You could use `spacy` which supposed to be more modern, but it is slower (since you need to load models instead of if-else rules).
+  - I would move on to using pretrained (Modern)-BERT text encoders from huggingface `transformers` if I want greater (not guaranteed, potential) performance.
 
 Quality of life (Training):
 
@@ -45,7 +45,7 @@ Quality of life (Codebase):
 Tree-based models:
 
 * `lightgbm`: Extremely fast. You could train this on 1 seconds on small datasets.
-        - You could use `xgboost`, but I don't like slow training speed.
+  - You could use `xgboost`, but I don't like slow training speed.
 * `catboost`: When stacking/ensembling, I found it pretty much improve diversity without degrading `AUROC` performance (competitive with `lightgbm`). It tunes much slower though.
 
 Hyper-parameter optimization:
@@ -60,7 +60,8 @@ Hyper-parameter optimization:
 uv add torch torchvision --extra-index-url https://download.pytorch.org/whl/cu130 --index-strategy unsafe-best-match -U
 ```
 
-This specific command was needed on Windows + `uv` package installer. We need `--index-strategy unsafe-best-match` because sometimes PyTorch indexes does not have Windows-compatible wheel listing for its dependencies (e.g. `markupsafe`).
+This specific command was needed on Windows + `uv` package installer.
+We need `--index-strategy unsafe-best-match` because sometimes PyTorch indexes does not have Windows-compatible wheel listing for its dependencies (e.g. `markupsafe`).
 
 I don't think Linux distributions will need this flag.
 
