@@ -25,6 +25,10 @@ Speed boost (Data Pipeline):
 * `ipykernel`: Required to launch Jupyter notebooks in VSCode IDE.
 * `pip`: Just in case VSCode wants to install stuff, but it doesn't want to use `uv`.
 
+Baseline models:
+
+* `scikit-learn`: Everyone use this. You could manage data splitting for cross validation (e.g. `StratifiedGroupKFold(...)`), train baseline models (e.g. `LogisticRegressionCV().fit(...)`) or perform data cleaning (e.g. `VarianceThreshold(threshold=0.0)`), etc.
+
 Text corpus data:
 
 * `nltk`: Text data cleaning (stopword removal, lemmatization, steming, etc).
